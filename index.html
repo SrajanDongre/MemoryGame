@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="icon" href="images/pokeball.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-cont">
+            <img id="sideBG" src="images/sideBG.jpg">
+        </div>
+
+        <div class="right-cont">
+            
+            <div class="wrapper">
+                <div class="stats-cont">
+                    <div id="moves-count"></div>
+                    <div id="time"></div>
+                </div>
+                <div class="board-container"></div>
+                <button id="stop" class="hide">Stop Game</button>       
+            </div>
+
+            <div class="game-container">
+                <div class="controls-cont">
+                    <img id="titleImg" src="images/pokemonT.png">
+                    <div id="head-cont">
+                        <img id="head-img" src="images/pikachu.png">
+                        <h1>Memory Game</h1>
+                    </div>
+                    <p id="result"></p>
+                    <button id="start">New Game</button>
+                </div>  
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

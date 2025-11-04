@@ -1,0 +1,227 @@
+body{
+    height: 100vh;
+    margin: 0;
+    display: flex;
+}
+
+.container{
+    grid-column: 2;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    background-image: linear-gradient(rgb(167, 247, 250),white);
+}
+
+.left-cont{
+    align-content: left;
+}
+
+#sideBG{
+    width: 300px;
+    height: 100vh;
+    position: fixed;
+}
+
+.right-cont{
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+}
+
+#head-cont{
+    grid-column: 2;
+    display: flex;
+}
+
+#head-img{
+    width: 80px;
+    height: 50px;
+    margin-top: 15px;
+}
+
+.wrapper{
+    box-sizing: border-box;
+    width: 510px;
+    padding: 40px;
+    background-color: rgb(252, 232, 55);
+    position:relative;
+    transform: translate(-50%, -3%);
+    left: -3%;
+    top: 6%;
+    border-radius: 20px;
+    border: 2px solid rgba(243, 241, 241, 0.973);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 50px rgba(5, 221, 250, 0.5); 
+}
+
+#titleImg{
+    width: 250px;
+    height: 100px;
+}
+
+.board-container{
+    position: relative;
+    width: 100%;
+    display: grid;
+    gap: 10px;
+}
+
+.stats-cont{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.card-cont{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+}
+
+.card-cont.flipped .card-before{
+    transform: rotateY(180deg);
+}
+
+.card-cont.flipped .card-after{
+    transform: rotateY(0deg);
+    box-shadow: 0 0 10px white;
+}
+
+.card-before, .card-after{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease-out;
+    backface-visibility: hidden;
+    border-radius: 10px;
+}
+
+.card-after{
+    transform: rotateY(180deg);
+}
+
+.front-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    background-color: white;
+    border: 2px solid;
+} 
+
+.front-img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 10px black;
+}
+
+.back-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    background-color: white;
+    border: 2px solid;
+}
+
+.controls-cont{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    left: 42%;
+    top: 3%;
+    width: 100%;
+    height: 100%;
+    width: 480px;
+    height: 500px;
+    padding: 20px;
+    padding-top: 80px;
+    border-radius: 20px;
+    background-color: rgb(252, 232, 55);
+    box-shadow: 0 0 50px rgba(5, 221, 250, 0.5);
+    border: 2px solid rgba(243, 241, 241, 0.973);
+}
+
+#start{
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    margin-top: 80px;
+    cursor: pointer;
+    font-size: medium;
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-color:  blue;
+    color: white;
+    background-image: linear-gradient(90deg,blue,rgb(121, 121, 241),blue);
+}
+
+#start:hover{
+    transform:scale(1.08);
+    box-shadow: 0 0 15px black;
+    border-color: greenyellow;
+    background-image: linear-gradient(90deg,green,greenyellow,green);
+}
+
+#stop{
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    display: block;
+    margin: 1.1em auto 0 auto;
+    cursor: pointer;
+    font-size: medium;
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-color:  blue;
+    color: white;
+    background-image: linear-gradient(90deg,blue,rgb(121, 121, 241),blue);
+}
+
+#stop:hover{
+    transform:scale(1.08);
+    box-shadow: 0 0 15px black;
+    border-color: red;
+    background-image: linear-gradient(90deg,red,rgb(252, 93, 93),red);
+}
+
+.hide{
+    display: none;
+}
+
+#result{
+    text-align: center;
+}
+
+#result h2{
+    font-size: large;
+}
+
+@media (max-width:420px) {
+    .wrapper{
+        width:320px;
+        height: 500px;
+        left: 40%;
+    }
+    .controls-cont{
+        width: 300px;
+        left: 10%;
+    }
+    .card-cont{
+        width: 50px;
+        height: 50px;
+    }
+    .front-img{
+        width: 50px;
+        height: 50px;
+    }
+    .back-img{
+        width: 50px;
+        height: 50px;
+    }
+    #stop{
+        margin-top: 100px;
+    }
+    #sideBG{
+        width: 100%;
+    }
+}
